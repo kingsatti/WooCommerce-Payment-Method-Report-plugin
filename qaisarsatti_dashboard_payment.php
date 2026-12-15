@@ -3,7 +3,7 @@
   Plugin Name: Qaisar Satti Dashboard Payment
   Description: Qaisar Satti Dashboard Payment
   Author: Qaisar Satti
-  Version: 1.0.1
+  Version: 1.0.2
   Author URI: https://store.qaisarsatti.com/
 */
 
